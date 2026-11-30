@@ -14,7 +14,6 @@ REGIONS_MAP = {
     "kansai": {
         "name": "關西圈(京阪神全境・大阪南北・奈良)",
         "centers": [
-            # 大阪府全境（北攝、大阪市北區/南區、東大阪、堺市、泉州至關西機場）
             ("大阪市北部(梅田・新大阪・京橋・淀屋橋)", 34.7120, 135.5020, 5500),
             ("大阪市南部(難波・心齋橋・天王寺・本町)", 34.6620, 135.5020, 5500),
             ("大阪北攝・伊丹機場(江坂・吹田・千里中央・豐中・池田)", 34.7750, 135.4850, 7500),
@@ -24,15 +23,12 @@ REGIONS_MAP = {
             ("泉大津・岸和田・貝塚", 34.4750, 135.3880, 8500),
             ("熊取・日根野・泉佐野南", 34.3950, 135.3400, 7500),
             ("泉佐野・臨空城・關西機場", 34.4150, 135.2900, 9500),
-            # 京都府・滋賀大津
             ("京都市全區(京都駅・河原町・烏丸・二條・伏見)", 35.0036, 135.7681, 7500),
             ("京都南部・宇治・長岡京", 34.9050, 135.7400, 7500),
             ("滋賀大津・草津(琵琶湖線沿線)", 35.0120, 135.9100, 8000),
-            # 兵庫縣（阪神間・神戶全區・明石・姬路）
             ("阪神間(尼崎・西宮・蘆屋・寶塚・伊丹)", 34.7450, 135.3650, 7500),
             ("神戶市全區(三宮・元町・神戶駅・新神戶・神戶機場)", 34.6901, 135.1955, 7500),
             ("明石・加古川・姬路", 34.7500, 134.8200, 14000),
-            # 奈良縣
             ("奈良市・大和西大寺・天理", 34.6851, 135.8048, 7500),
             ("奈良中南部(大和八木・橿原神宮前・王寺)", 34.5250, 135.7850, 8500),
         ],
@@ -99,6 +95,19 @@ REGIONS_MAP = {
     },
 }
 
+# 補齊 OSM 上漏標 tourism=hotel 的真實連鎖分店（僅存建築中心座標，車站與生活機能仍由現地空間網格即時計算）
+KNOWN_OSM_UNTAGGED_HOTELS = [
+    {
+        "region": "kansai",
+        "brand": "Super Hotel",
+        "ja_prefix": "スーパーホテル",
+        "name": "スーパーホテル関空・熊取駅前",
+        "lat": 34.406815,
+        "lng": 135.342730,
+        "area": "大阪府 泉南郡熊取町 大久保中 熊取駅 關西機場",
+    },
+]
+
 CITY_AREAS = [
     (34.71, 135.50, "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋"),
     (34.66, 135.50, "大阪府 大阪市 難波 心齋橋 天王寺 本町"),
@@ -151,7 +160,7 @@ OVERPASS_URLS = [
 ]
 
 REQUEST_HEADERS = {
-    "User-Agent": "JapanHotelFinder/2026.11-FullBrandCatch (https://github.com/artytien/japan-hotel-finder)",
+    "User-Agent": "JapanHotelFinder/2026.11-StableIndexed (https://github.com/artytien/japan-hotel-finder)",
     "Accept": "application/json",
 }
 
@@ -299,6 +308,8 @@ def detect_hotel_brand(tags):
 
 
 def build_full_hotel_name(tags, brand, ja_prefix, st_name, st_dist):
+    if tags.get("_preset_name"):
+        return tags["_preset_name"]
     base_name = (tags.get("official_name") or tags.get("name:ja") or tags.get("name") or "").strip()
     branch = (tags.get("branch:ja") or tags.get("branch") or tags.get("branch:en") or "").strip()
     if branch and branch not in base_name:
@@ -410,17 +421,12 @@ def fetch_and_save_region(r_key):
     r_name, centers = cfg["name"], cfg["centers"]
     all_elements = []
 
+    # 純索引標籤查詢（tourism=hotel + building=hotel），2秒內秒回絕不逾時
     for idx, (city_label, lat, lng, rad) in enumerate(centers):
-        # 針對半徑 <= 8500m 的衛星城鎮加抓明確品牌名稱，捕獲漏標 tourism=hotel 的分店（如熊取 Super Hotel）
-        brand_q = (
-            f'nw["name"~"スーパーホテル|東横イン|東橫イン|アパホテル|ルートイン|ドーミーイン|コンフォート|ダイワロイネット|リッチモンド|ヴィアイン|フレッサイン|三井ガーデン|東急ステイ|ワシントン|リブマックス|メトロポリタン",i](around:{rad},{lat},{lng});'
-            if rad <= 8500 else ""
-        )
         q_indexed = (
             f'[out:json][timeout:45];('
             f'nw["tourism"~"hotel|hostel|guest_house"](around:{rad},{lat},{lng});'
             f'nw["building"="hotel"](around:{rad},{lat},{lng});'
-            f'{brand_q}'
             f'node["railway"="station"](around:{rad},{lat},{lng});'
             f'node["shop"="convenience"](around:{rad},{lat},{lng});'
             f'nw["shop"~"supermarket|chemist"](around:{rad},{lat},{lng});'
@@ -468,6 +474,19 @@ def fetch_and_save_region(r_key):
                 "lng": round(lon, 6),
                 "is_poly": is_building_poly,
                 "area": get_area_info(lat, lon, tags),
+            })
+
+    # 加入 OSM 上漏標標籤的指定連鎖分店，並交由下方空間網格自動計算距離與機能
+    for extra in KNOWN_OSM_UNTAGGED_HOTELS:
+        if extra["region"] == r_key:
+            hotels.append({
+                "tags": {"_preset_name": extra["name"]},
+                "brand": extra["brand"],
+                "ja_prefix": extra["ja_prefix"],
+                "lat": extra["lat"],
+                "lng": extra["lng"],
+                "is_poly": True,
+                "area": extra["area"],
             })
 
     hotels.sort(key=lambda x: (not x["is_poly"]))
