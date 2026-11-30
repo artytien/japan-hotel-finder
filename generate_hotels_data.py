@@ -151,7 +151,7 @@ OVERPASS_URLS = [
 ]
 
 REQUEST_HEADERS = {
-    "User-Agent": "JapanHotelFinder/2026.11-IndexedFast (https://github.com/artytien/japan-hotel-finder)",
+    "User-Agent": "JapanHotelFinder/2026.11-FullBrandCatch (https://github.com/artytien/japan-hotel-finder)",
     "Accept": "application/json",
 }
 
@@ -411,10 +411,16 @@ def fetch_and_save_region(r_key):
     all_elements = []
 
     for idx, (city_label, lat, lng, rad) in enumerate(centers):
+        # 針對半徑 <= 8500m 的衛星城鎮加抓明確品牌名稱，捕獲漏標 tourism=hotel 的分店（如熊取 Super Hotel）
+        brand_q = (
+            f'nw["name"~"スーパーホテル|東横イン|東橫イン|アパホテル|ルートイン|ドーミーイン|コンフォート|ダイワロイネット|リッチモンド|ヴィアイン|フレッサイン|三井ガーデン|東急ステイ|ワシントン|リブマックス|メトロポリタン",i](around:{rad},{lat},{lng});'
+            if rad <= 8500 else ""
+        )
         q_indexed = (
             f'[out:json][timeout:45];('
             f'nw["tourism"~"hotel|hostel|guest_house"](around:{rad},{lat},{lng});'
             f'nw["building"="hotel"](around:{rad},{lat},{lng});'
+            f'{brand_q}'
             f'node["railway"="station"](around:{rad},{lat},{lng});'
             f'node["shop"="convenience"](around:{rad},{lat},{lng});'
             f'nw["shop"~"supermarket|chemist"](around:{rad},{lat},{lng});'
