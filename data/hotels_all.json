@@ -50,7 +50,7 @@
     }
   },
   {
-    "id": "kansai_150",
+    "id": "kansai_151",
     "name": "東横INN 烏丸駅前",
     "brand": "Toyoko Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -461,7 +461,7 @@
     }
   },
   {
-    "id": "kansai_167",
+    "id": "kansai_168",
     "name": "スーパーホテル 新大宮駅前",
     "brand": "Super Hotel",
     "area": "奈良県 奈良縣 奈良市 大和西大寺 天理市",
@@ -513,7 +513,7 @@
     }
   },
   {
-    "id": "kansai_165",
+    "id": "kansai_166",
     "name": "スーパーホテル 奈良駅前",
     "brand": "Super Hotel",
     "area": "奈良県 奈良縣 奈良市 大和西大寺 天理市",
@@ -565,7 +565,7 @@
     }
   },
   {
-    "id": "kansai_156",
+    "id": "kansai_157",
     "name": "R&Bホテル神戸",
     "brand": "Washington Hotel",
     "area": "兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -642,7 +642,7 @@
     }
   },
   {
-    "id": "kansai_107",
+    "id": "kansai_108",
     "name": "東横INN大阪谷四交差点",
     "brand": "Toyoko Inn",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -1019,7 +1019,7 @@
     "station_dist": 86,
     "airport_lines": [],
     "amenities": {
-      "lawson": 121,
+      "lawson": 109,
       "seven": 95,
       "familymart": 22,
       "starbucks": 441,
@@ -2038,7 +2038,7 @@
     }
   },
   {
-    "id": "kansai_149",
+    "id": "kansai_150",
     "name": "Toyoko Inn Kyoto Shijo Omiya",
     "brand": "Toyoko Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -2630,7 +2630,7 @@
     }
   },
   {
-    "id": "kansai_168",
+    "id": "kansai_169",
     "name": "東横イン 新大宮駅前",
     "brand": "Toyoko Inn",
     "area": "奈良県 奈良縣 奈良市 大和西大寺 天理市",
@@ -3123,7 +3123,7 @@
     }
   },
   {
-    "id": "kansai_120",
+    "id": "kansai_121",
     "name": "dormy inn hotel",
     "brand": "Dormy Inn",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -3148,7 +3148,7 @@
     }
   },
   {
-    "id": "kansai_146",
+    "id": "kansai_147",
     "name": "ヴィアインプライム京都駅八条口",
     "brand": "Via Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -3173,6 +3173,33 @@
       "kfc": 730,
       "drugstore": 63,
       "supermarket": 165
+    }
+  },
+  {
+    "id": "kansai_98",
+    "name": "スーパーホテル関空・熊取駅前",
+    "brand": "Super Hotel",
+    "area": "大阪府 泉南郡熊取町 大久保中 熊取駅 關西機場",
+    "region": "kansai",
+    "lat": 34.406815,
+    "lng": 135.34273,
+    "station_name": "熊取",
+    "station_dist": 149,
+    "airport_lines": [
+      "RAIL_HARUKA"
+    ],
+    "amenities": {
+      "lawson": 1146,
+      "seven": 265,
+      "familymart": 170,
+      "starbucks": 9999,
+      "doutor": 1729,
+      "komeda": 9999,
+      "mcdonalds": 655,
+      "mos": 9999,
+      "kfc": 1649,
+      "drugstore": 117,
+      "supermarket": 486
     }
   },
   {
@@ -3405,7 +3432,7 @@
     }
   },
   {
-    "id": "kansai_114",
+    "id": "kansai_115",
     "name": "相鉄フレッサイン 淀屋橋",
     "brand": "Fresa Inn",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -3557,7 +3584,7 @@
     }
   },
   {
-    "id": "kansai_100",
+    "id": "kansai_101",
     "name": "東横INN 谷町四丁目駅前",
     "brand": "Toyoko Inn",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -3764,7 +3791,7 @@
     }
   },
   {
-    "id": "kansai_111",
+    "id": "kansai_112",
     "name": "天然温泉 浪花の湯 御宿 野乃 大阪淀屋橋",
     "brand": "Dormy Inn",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -3996,7 +4023,7 @@
     }
   },
   {
-    "id": "kansai_113",
+    "id": "kansai_114",
     "name": "ダイワロイネットホテル 大阪堺筋本町 PREMIER",
     "brand": "Daiwa Roynet",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -4644,7 +4671,7 @@
     }
   },
   {
-    "id": "kansai_105",
+    "id": "kansai_106",
     "name": "ホテルヴィアイン心斎橋長堀通",
     "brand": "Via Inn",
     "area": "大阪市  西区 新町  大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -4926,7 +4953,7 @@
     }
   },
   {
-    "id": "kansai_102",
+    "id": "kansai_103",
     "name": "アパホテル 谷町四丁目駅前",
     "brand": "APA Hotel",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -4951,7 +4978,7 @@
     }
   },
   {
-    "id": "kansai_145",
+    "id": "kansai_146",
     "name": "東急ステイ 烏丸御池駅前",
     "brand": "Tokyu Stay",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -5051,7 +5078,7 @@
     }
   },
   {
-    "id": "kansai_159",
+    "id": "kansai_160",
     "name": "アパホテル 三宮駅前",
     "brand": "APA Hotel",
     "area": "兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -5078,7 +5105,7 @@
     }
   },
   {
-    "id": "kansai_161",
+    "id": "kansai_162",
     "name": "東横INN 貿易センター駅前",
     "brand": "Toyoko Inn",
     "area": "兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -5185,7 +5212,7 @@
     }
   },
   {
-    "id": "kansai_104",
+    "id": "kansai_105",
     "name": "ドーミーイン梅田東",
     "brand": "Dormy Inn",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -5262,7 +5289,7 @@
     }
   },
   {
-    "id": "kansai_128",
+    "id": "kansai_129",
     "name": "アパホテル 岸和田駅前",
     "brand": "APA Hotel",
     "area": "大阪府 泉大津市 岸和田市 貝塚市",
@@ -5369,7 +5396,7 @@
     }
   },
   {
-    "id": "kansai_164",
+    "id": "kansai_165",
     "name": "コンフォートホテル 奈良",
     "brand": "Comfort Hotel",
     "area": "奈良県 奈良縣 奈良市 大和西大寺 天理市",
@@ -5573,7 +5600,7 @@
     }
   },
   {
-    "id": "kansai_101",
+    "id": "kansai_102",
     "name": "ダイワロイネットホテル大阪北浜",
     "brand": "Daiwa Roynet",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -5648,7 +5675,7 @@
     }
   },
   {
-    "id": "kansai_135",
+    "id": "kansai_136",
     "name": "R&Bホテル京都駅八条口",
     "brand": "Washington Hotel",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -5801,7 +5828,7 @@
     }
   },
   {
-    "id": "kansai_134",
+    "id": "kansai_135",
     "name": "スーパーホテル 京都河原町駅前",
     "brand": "Super Hotel",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -5878,7 +5905,7 @@
     }
   },
   {
-    "id": "kansai_163",
+    "id": "kansai_164",
     "name": "スーパーホテルJR奈良駅前・三条通り",
     "brand": "Super Hotel",
     "area": "奈良県 奈良縣 奈良市 大和西大寺 天理市",
@@ -5957,7 +5984,7 @@
     }
   },
   {
-    "id": "kansai_122",
+    "id": "kansai_123",
     "name": "ダイワロイネットホテル 大阪上本町駅前",
     "brand": "Daiwa Roynet",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -6302,7 +6329,7 @@
     }
   },
   {
-    "id": "kansai_116",
+    "id": "kansai_117",
     "name": "Tokyu Stay Osaka Honmachi",
     "brand": "Tokyu Stay",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -6435,7 +6462,7 @@
     }
   },
   {
-    "id": "kansai_137",
+    "id": "kansai_138",
     "name": "ドーミーインプレミアム京都駅前",
     "brand": "Dormy Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -7865,7 +7892,7 @@
     }
   },
   {
-    "id": "kansai_157",
+    "id": "kansai_158",
     "name": "アパホテル 神戸三宮",
     "brand": "APA Hotel",
     "area": "兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -7994,7 +8021,7 @@
     }
   },
   {
-    "id": "kansai_99",
+    "id": "kansai_100",
     "name": "東横INN 大阪梅田東",
     "brand": "Toyoko Inn",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -8097,7 +8124,7 @@
     }
   },
   {
-    "id": "kansai_112",
+    "id": "kansai_113",
     "name": "東横イン 大阪天神橋筋六丁目",
     "brand": "Toyoko Inn",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -8355,7 +8382,7 @@
     }
   },
   {
-    "id": "kansai_141",
+    "id": "kansai_142",
     "name": "ダイワロイネットホテル京都テラス八条東口",
     "brand": "Daiwa Roynet",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -9233,7 +9260,7 @@
     }
   },
   {
-    "id": "kansai_115",
+    "id": "kansai_116",
     "name": "アパホテル 福島駅前",
     "brand": "APA Hotel",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -9260,7 +9287,7 @@
     }
   },
   {
-    "id": "kansai_155",
+    "id": "kansai_156",
     "name": "ダイワロイネットホテル 三宮・花時計前駅前",
     "brand": "Daiwa Roynet",
     "area": "神戸市  中央区   兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -9730,7 +9757,7 @@
     }
   },
   {
-    "id": "kansai_160",
+    "id": "kansai_161",
     "name": "コンフォートホテル 三ノ宮駅前",
     "brand": "Comfort Hotel",
     "area": "兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -9836,7 +9863,7 @@
     }
   },
   {
-    "id": "kansai_138",
+    "id": "kansai_139",
     "name": "ダイワロイネットホテル京都駅前",
     "brand": "Daiwa Roynet",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -9889,7 +9916,7 @@
     }
   },
   {
-    "id": "kansai_154",
+    "id": "kansai_155",
     "name": "ホテルリブマックス尼崎",
     "brand": "LiveMax",
     "area": "兵庫県尼崎市西御園町１１９－１ 兵庫県 兵庫縣 尼崎市 西宮市 蘆屋市 寶塚市 伊丹市",
@@ -10169,7 +10196,7 @@
     }
   },
   {
-    "id": "kansai_117",
+    "id": "kansai_118",
     "name": "アパホテル 長堀橋駅前",
     "brand": "APA Hotel",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -10325,7 +10352,7 @@
     }
   },
   {
-    "id": "kansai_106",
+    "id": "kansai_107",
     "name": "ダイワロイネットホテル 西大橋駅前",
     "brand": "Daiwa Roynet",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -10350,7 +10377,7 @@
     }
   },
   {
-    "id": "kansai_152",
+    "id": "kansai_153",
     "name": "スーパーホテル 大津駅前",
     "brand": "Super Hotel",
     "area": "滋賀県 滋賀縣 大津市 草津市",
@@ -10377,7 +10404,7 @@
     }
   },
   {
-    "id": "kansai_143",
+    "id": "kansai_144",
     "name": "相鉄フレッサイン 京都駅八条口",
     "brand": "Fresa Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -10480,7 +10507,7 @@
     }
   },
   {
-    "id": "kansai_121",
+    "id": "kansai_122",
     "name": "ヴィアイン 天王寺駅前",
     "brand": "Via Inn",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -10558,7 +10585,7 @@
     }
   },
   {
-    "id": "kansai_133",
+    "id": "kansai_134",
     "name": "アパホテル 京都駅前",
     "brand": "APA Hotel",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -10586,7 +10613,7 @@
     }
   },
   {
-    "id": "kansai_162",
+    "id": "kansai_163",
     "name": "スーパーホテル 加古川駅前",
     "brand": "Super Hotel",
     "area": "兵庫県 兵庫縣 姬路市 明石市 加古川市",
@@ -10611,7 +10638,7 @@
     }
   },
   {
-    "id": "kansai_103",
+    "id": "kansai_104",
     "name": "スーパーホテル 谷町四丁目駅前",
     "brand": "Super Hotel",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -11001,7 +11028,7 @@
     }
   },
   {
-    "id": "kansai_119",
+    "id": "kansai_120",
     "name": "ダイワロイネットホテル大阪心斎橋",
     "brand": "Daiwa Roynet",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -11026,7 +11053,7 @@
     }
   },
   {
-    "id": "kansai_126",
+    "id": "kansai_127",
     "name": "コンフォートホテル堺",
     "brand": "Comfort Hotel",
     "area": "大阪府 堺市 堺駅 堺東 中百舌鳥",
@@ -11103,7 +11130,7 @@
     }
   },
   {
-    "id": "kansai_109",
+    "id": "kansai_110",
     "name": "R&Bホテル 新大阪北口",
     "brand": "Washington Hotel",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -11421,7 +11448,7 @@
     }
   },
   {
-    "id": "kansai_123",
+    "id": "kansai_124",
     "name": "東横INN 動物園前駅前",
     "brand": "Toyoko Inn",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -12476,7 +12503,7 @@
     }
   },
   {
-    "id": "kansai_124",
+    "id": "kansai_125",
     "name": "ダイワロイネットホテル（堺東駅周邊）",
     "brand": "Daiwa Roynet",
     "area": "大阪府 堺市 堺駅 堺東 中百舌鳥",
@@ -12583,7 +12610,7 @@
     }
   },
   {
-    "id": "kansai_147",
+    "id": "kansai_148",
     "name": "相鉄フレッサイン（清水五条駅周邊）",
     "brand": "Fresa Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -13120,7 +13147,7 @@
     }
   },
   {
-    "id": "kansai_110",
+    "id": "kansai_111",
     "name": "アパホテル（堺筋本町駅周邊）",
     "brand": "APA Hotel",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -13272,7 +13299,7 @@
     }
   },
   {
-    "id": "kansai_108",
+    "id": "kansai_109",
     "name": "コンフォートホテル大阪心斎橋",
     "brand": "Comfort Hotel",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -13297,7 +13324,7 @@
     }
   },
   {
-    "id": "kansai_151",
+    "id": "kansai_152",
     "name": "東横イン 京都琵琶湖大津",
     "brand": "Toyoko Inn",
     "area": "滋賀県 滋賀縣 大津市 草津市",
@@ -13474,7 +13501,7 @@
     }
   },
   {
-    "id": "kansai_118",
+    "id": "kansai_119",
     "name": "コンフォートホテル新大阪",
     "brand": "Comfort Hotel",
     "area": "大阪府 大阪市 梅田 新大阪 京橋 淀屋橋",
@@ -13502,7 +13529,7 @@
     }
   },
   {
-    "id": "kansai_125",
+    "id": "kansai_126",
     "name": "スーパーホテル 堺マリティナ",
     "brand": "Super Hotel",
     "area": "大阪府 堺市 堺駅 堺東 中百舌鳥",
@@ -13529,7 +13556,7 @@
     }
   },
   {
-    "id": "kansai_166",
+    "id": "kansai_167",
     "name": "奈良ワシントンホテルプラザ",
     "brand": "Washington Hotel",
     "area": "奈良県奈良市下三条町31-1 奈良県 奈良縣 奈良市 大和西大寺 天理市",
@@ -13712,7 +13739,7 @@
     }
   },
   {
-    "id": "kansai_131",
+    "id": "kansai_132",
     "name": "東横イン五条烏丸 (Toyoko Inn)",
     "brand": "Toyoko Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -13962,7 +13989,7 @@
     }
   },
   {
-    "id": "kansai_132",
+    "id": "kansai_133",
     "name": "アパホテル京都駅堀川通 京都駅堀川通り",
     "brand": "APA Hotel",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -14015,7 +14042,7 @@
     }
   },
   {
-    "id": "kansai_139",
+    "id": "kansai_140",
     "name": "Mitsui Garden Hotel Kyoto Shijo",
     "brand": "Mitsui Garden",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -14092,7 +14119,7 @@
     }
   },
   {
-    "id": "kansai_98",
+    "id": "kansai_99",
     "name": "東横イン大阪船場東",
     "brand": "Toyoko Inn",
     "area": "大阪府 大阪市 難波 心齋橋 天王寺 本町",
@@ -14428,7 +14455,7 @@
     }
   },
   {
-    "id": "kansai_142",
+    "id": "kansai_143",
     "name": "三井ガーデンホテル京都新町別邸",
     "brand": "Mitsui Garden",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -15144,7 +15171,7 @@
     }
   },
   {
-    "id": "kansai_127",
+    "id": "kansai_128",
     "name": "東横INN（堺東駅周邊）",
     "brand": "Toyoko Inn",
     "area": "大阪府 堺市 堺駅 堺東 中百舌鳥",
@@ -15477,7 +15504,7 @@
     }
   },
   {
-    "id": "kansai_136",
+    "id": "kansai_137",
     "name": "東横イン 京都五条大宮",
     "brand": "Toyoko Inn",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -15502,7 +15529,7 @@
     }
   },
   {
-    "id": "kansai_158",
+    "id": "kansai_159",
     "name": "東横イン神戸三宮1",
     "brand": "Toyoko Inn",
     "area": "兵庫県 兵庫縣 神戶市 三宮 元町 新神戶",
@@ -15631,7 +15658,7 @@
     }
   },
   {
-    "id": "kansai_144",
+    "id": "kansai_145",
     "name": "Comfort Hotel Kyoto Horigawagojo",
     "brand": "Comfort Hotel",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -15681,7 +15708,7 @@
     }
   },
   {
-    "id": "kansai_140",
+    "id": "kansai_141",
     "name": "APA Hotel Kyoto Gojo Omiya",
     "brand": "APA Hotel",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -15731,7 +15758,7 @@
     }
   },
   {
-    "id": "kansai_148",
+    "id": "kansai_149",
     "name": "hotel livemax",
     "brand": "LiveMax",
     "area": "京都府 京都市 河原町 烏丸 京都駅 二條 伏見",
@@ -15806,7 +15833,7 @@
     }
   },
   {
-    "id": "kansai_129",
+    "id": "kansai_130",
     "name": "ホテルルートイン大阪和泉府中",
     "brand": "Route Inn",
     "area": "和泉市   府中町  大阪府 泉大津市 岸和田市 貝塚市",
@@ -16170,7 +16197,7 @@
     }
   },
   {
-    "id": "kansai_153",
+    "id": "kansai_154",
     "name": "スーパーホテル（草津駅周邊）",
     "brand": "Super Hotel",
     "area": "滋賀県 滋賀縣 大津市 草津市",
@@ -17195,7 +17222,7 @@
     }
   },
   {
-    "id": "kansai_130",
+    "id": "kansai_131",
     "name": "ホテルルートイン大阪和泉",
     "brand": "Route Inn",
     "area": "和泉市     大阪府 泉大津市 岸和田市 貝塚市",
